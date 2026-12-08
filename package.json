@@ -1,6 +1,6 @@
 {
   "name": "rs-ge",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Unofficial, typed, dependency-free TypeScript client for Georgia's Revenue Service (rs.ge) SOAP services: TaxPayer, WayBill and e-invoices. Runs on Node, Cloudflare Workers, Deno and Bun.",
   "license": "MIT",
   "author": "Leon Weber",
